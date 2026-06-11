@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Klaus &amp; Sons | Plumbing, Heating &amp; Air Conditioning Since 1973</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-highest": "#d9e3f4",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#2a1700",
+                        "on-background": "#121c28",
+                        "emergency-red": "#DC2626",
+                        "on-secondary-fixed-variant": "#454747",
+                        "outline": "#75777d",
+                        "on-secondary-container": "#616363",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "primary-fixed": "#d7e3fc",
+                        "inverse-surface": "#27313e",
+                        "on-tertiary": "#ffffff",
+                        "inverse-on-surface": "#eaf1ff",
+                        "on-primary-fixed-variant": "#3c475b",
+                        "secondary-fixed": "#e2e2e2",
+                        "on-surface-variant": "#45474c",
+                        "on-surface": "#121c28",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#c6c6c7",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#eef4ff",
+                        "inverse-primary": "#bbc7df",
+                        "primary": "#000000",
+                        "background": "#f8f9ff",
+                        "tertiary": "#000000",
+                        "outline-variant": "#c5c6cd",
+                        "on-primary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-variant": "#d9e3f4",
+                        "on-tertiary-fixed": "#2a1700",
+                        "surface-container-high": "#dfe9fa",
+                        "surface-bright": "#f8f9ff",
+                        "on-primary-container": "#79849b",
+                        "secondary": "#5d5f5f",
+                        "tertiary-fixed": "#ffddb8",
+                        "surface-dim": "#d1dbec",
+                        "secondary-container": "#dfe0e0",
+                        "surface-container": "#e5eeff",
+                        "on-secondary-fixed": "#1a1c1c",
+                        "service-blue": "#3170B8",
+                        "surface-tint": "#535f74",
+                        "surface": "#f8f9ff",
+                        "surface-muted": "#F3F4F6",
+                        "on-tertiary-container": "#b87500",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "primary-fixed-dim": "#bbc7df",
+                        "on-primary-fixed": "#101c2e",
+                        "primary-container": "#101c2e",
+                        "amber-accent": "#F59E0B",
+                        "navy-deep": "#0A1628"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "section-gap": "80px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "container-max": "1280px",
+                        "component-padding": "12px"
+                    },
+                    "fontFamily": {
+                        "label-md": ["Inter"],
+                        "headline-xl": ["Montserrat"],
+                        "body-lg": ["Inter"],
+                        "headline-md": ["Montserrat"],
+                        "headline-xl-mobile": ["Montserrat"],
+                        "body-md": ["Inter"],
+                        "headline-lg": ["Montserrat"]
+                    },
+                    "fontSize": {
+                        "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "headline-xl-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .emergency-strip {
+            background: linear-gradient(90deg, #DC2626 0%, #93000a 100%);
+        }
+        .technical-texture {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Micro-interactions & Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @keyframes shimmer {
+            0% { background-position: -200% center; }
+            100% { background-position: 200% center; }
+        }
+        .btn-shimmer {
+            background: linear-gradient(90deg, #F59E0B 0%, #fbbf24 25%, #F59E0B 50%, #fbbf24 75%, #F59E0B 100%);
+            background-size: 200% auto;
+            animation: shimmer 4s infinite linear;
+        }
+        .btn-shimmer:hover {
+            animation: shimmer 1s infinite linear;
+        }
+
+        .card-lift {
+            transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+        }
+        .card-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        @keyframes pulse-pin {
+            0% { transform: scale(1); opacity: 1; }
+            50% { transform: scale(1.2); opacity: 0.8; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+        .pulse-icon {
+            animation: pulse-pin 2s infinite ease-in-out;
+        }
+
+        .header-scrolled {
+            background-color: rgba(255, 255, 255, 0.9) !important;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+            height: 4.5rem !important;
+        }
+
+        input:focus, select:focus {
+            transform: translateY(-1px);
+            transition: all 0.2s ease;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- Emergency Strip -->
+<div class="emergency-strip text-white py-2 px-4 text-center font-label-md uppercase tracking-widest z-50 sticky top-0">
+    24/7 Emergency Service Available - Call Now (909) 982-5698
+</div>
+<!-- TopNavBar -->
+<header class="bg-surface-container-lowest border-b border-outline-variant shadow-sm sticky top-[36px] z-40 transition-all duration-300 h-20" id="main-header">
+<nav class="flex justify-between items-center w-full px-section-gap max-w-container-max mx-auto h-full">
+<div class="text-headline-md font-headline-md font-bold text-primary flex items-center gap-2 hover:scale-105 transition-transform cursor-pointer">
+<span class="material-symbols-outlined text-service-blue" style="font-size: 32px;">build</span>
+            Klaus &amp; Sons
+        </div>
+<div class="hidden md:flex items-center gap-8 font-label-md">
+<a class="text-primary border-b-2 border-primary font-bold pb-1 transition-all" href="#">Plumbing</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-y-[-1px] inline-block" href="#">Heating</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-y-[-1px] inline-block" href="#">Air Conditioning</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-y-[-1px] inline-block" href="#">Maintenance</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-y-[-1px] inline-block" href="#">Reviews</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:translate-y-[-1px] inline-block" href="#">About</a>
+</div>
+<div class="flex items-center gap-4">
+<a class="hidden lg:block font-bold text-primary hover:text-service-blue transition-colors" href="tel:9099825698">909-982-5698</a>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-lg font-label-md uppercase transition-all hover:scale-105 active:scale-95 hover:shadow-lg">
+                Request Service
+            </button>
+</div>
+</nav>
+</header>
+<!-- Hero Section -->
+<section class="relative bg-navy-deep py-24 overflow-hidden reveal">
+<div class="absolute inset-0 technical-texture opacity-30"></div>
+<div class="max-w-container-max mx-auto px-section-gap relative z-10 flex flex-col md:flex-row items-center gap-12">
+<div class="flex-1 text-center md:text-left">
+<div class="inline-flex items-center gap-2 bg-service-blue/20 text-service-blue px-4 py-1 rounded-full mb-6 font-label-md">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">verified</span>
+                CELEBRATING 50 YEARS OF EXCELLENCE
+            </div>
+<h1 class="text-white font-headline-xl text-headline-xl mb-6 leading-tight">
+                Trusted Plumbing, Heating &amp; AC Since 1973
+            </h1>
+<p class="text-on-primary-container text-body-lg mb-8 max-w-xl">
+                Experience the precision of a master technician. 24/7 emergency support, licensed expertise, and a 4.9★ Google rating.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+<button class="btn-shimmer text-navy-deep px-8 py-4 rounded-lg font-bold text-lg flex items-center justify-center gap-2 hover:scale-105 transition-all shadow-xl">
+<span class="material-symbols-outlined">call</span>
+                    Call Now
+                </button>
+<button class="border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg flex items-center justify-center gap-2 hover:bg-white/10 hover:scale-105 transition-all">
+<span class="material-symbols-outlined">calendar_month</span>
+                    Schedule Online
+                </button>
+</div>
+</div>
+<div class="flex-1 w-full max-w-lg transition-transform duration-700 hover:scale-[1.02]">
+<div class="relative rounded-xl overflow-hidden shadow-2xl border-4 border-white/10">
+<img alt="Professional HVAC Service" class="w-full h-auto" data-alt="A professional HVAC technician in a clean navy blue uniform inspecting a high-efficiency residential air conditioning unit in a well-lit modern utility room. The scene is shot with high-end corporate photography style, using shallow depth of field to emphasize the technician's precise hand movements. The lighting is crisp and cool, highlighting the metallic textures of the equipment against the deep navy branding of the service provider." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfbjmpJnNKEqDNK_yOrS3dphd0odMH-OWgEdcn8PH4J0CiJcWXn-EgbgAOaUyDFQGWDQ6eMjieBvcrqqUfwX_qx5cZFudNhDzcAZBriBSEJeG6OGDtkd-hwe-d5K02fLTTvkB8NZMwNRQmRO7_d8pO7TIGflhFgKoxiQPpoYyT9-U6ImOdXmaZQns99PQux2NEMArtnlG3B_6v-ScHxMvu1TUFyHa46S8oVos-IUFqLdczbcnwmuTmucH1-Wr4uj24DWTpoxHu2HQ"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Bar -->
+<section class="bg-white py-12 border-b border-outline-variant reveal">
+<div class="max-w-container-max mx-auto px-section-gap">
+<div class="grid grid-cols-2 md:grid-cols-5 gap-8 items-center justify-items-center opacity-70 hover:opacity-100 transition-opacity">
+<div class="flex flex-col items-center hover:scale-110 transition-transform cursor-default">
+<span class="text-primary font-bold text-xl">BBB A+</span>
+<span class="text-[10px] uppercase tracking-tighter">Accredited</span>
+</div>
+<div class="flex items-center gap-2 hover:scale-110 transition-transform cursor-default">
+<span class="material-symbols-outlined text-amber-accent" style="font-variation-settings: 'FILL' 1;">stars</span>
+<span class="font-bold">Google Guaranteed</span>
+</div>
+<div class="text-center font-bold text-sm hover:scale-110 transition-transform cursor-default">NATE CERTIFIED</div>
+<div class="text-center italic font-serif hover:scale-110 transition-transform cursor-default">Lennox Partner</div>
+<div class="flex flex-col items-center hover:scale-110 transition-transform cursor-default">
+<span class="text-service-blue font-bold text-xl">50+ YEARS</span>
+<span class="text-[10px] uppercase tracking-tighter">Inland Empire</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="py-section-gap max-w-container-max mx-auto px-section-gap reveal">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Complete Home Comfort Solutions</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">From leaky pipes to full HVAC installations, our master technicians handle it all with precision and care.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-white rounded-lg p-component-padding shadow-sm border border-outline-variant hover:shadow-lg transition-all group card-lift">
+<div class="h-48 rounded overflow-hidden mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A detailed close-up shot of professional plumbing work inside a modern luxury kitchen. Polished chrome pipes and high-end fixtures are perfectly aligned, reflecting clean studio lighting. The aesthetic is industrial yet pristine, emphasizing heritage precision and master craftsmanship. The overall mood is organized and reliable, consistent with a high-end service provider." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQ3WKNqucGO9NhU4THjOuB9eUfXepWfPBrWV0iuHOpc7tIthPaf2VfY2YPcv8XlB_dFfaFQiq3-i2C3G27v3v5YNlTbrhlAYX7fZveE8WwQsBIZQIDv6gtDiqG5t473EHrxJMOsrqFSbGLgRpY00EbONcquE6OWy_pnL06E-Qq80TXLxobX0wNICra0LPT2ombn3LhDU-Y71litJJps4iVziGw-VgJFOmQi39_wtVgWSaWzRFoeFmvmXUGsS9vKt_oUaf-0eVOTDw"/>
+</div>
+<span class="material-symbols-outlined text-service-blue mb-4 transition-transform group-hover:rotate-12" style="font-size: 40px;">faucet</span>
+<h3 class="font-headline-md text-headline-md mb-2">Residential Plumbing</h3>
+<p class="text-on-surface-variant mb-6">Drain cleaning, pipe repair, and fixture installations by experts.</p>
+<a class="text-primary font-bold flex items-center gap-2 hover:gap-4 transition-all" href="#">
+                Learn More <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<!-- Card 2 -->
+<div class="bg-navy-deep text-white rounded-lg p-component-padding shadow-sm hover:shadow-lg transition-all group card-lift">
+<div class="h-48 rounded overflow-hidden mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An emergency plumbing service scene at night, illuminated by the bright amber safety lights of a service truck. Rain drops are visible in the cold air, creating a sense of urgency. The focus is on a technician's gloved hand holding a heavy-duty wrench against a backdrop of deep navy and bright white light. The atmosphere is heroic and responsive, conveying immediate relief for home emergencies." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiBrk34KB3gDyekOuC4YTqtCMadABY3LP0pFfWJxIi1WEDSHp8Hu8QwQRPH6eS7Wz73nby9DN5Fol4SFqZIm3899qlmS9CQWhK1WuL0Teg0TMzEbc-lwcqTDZzBEWrDd5etrvRVNxha_6HHt-Lvb_ruVtF38sFnW3pzCJ-bhPE_MkKXCUojQoVBveNjXE-gJpMMMC3lekdLLF-FO7MG4kBdZZWtRge1KpxK9qkOM2eS5v8W2-U_jrF_QJYqqUrYpFCm1T3-1XVR2w"/>
+</div>
+<span class="material-symbols-outlined text-amber-accent mb-4 transition-transform group-hover:scale-110" style="font-size: 40px;">emergency_home</span>
+<h3 class="font-headline-md text-headline-md mb-2">Emergency Plumbing</h3>
+<p class="text-white/70 mb-6">Available 24/7 for leaks, bursts, and backups when you need us most.</p>
+<a class="text-amber-accent font-bold flex items-center gap-2 hover:gap-4 transition-all" href="#">
+                Get Help Now <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<!-- Card 3 -->
+<div class="bg-white rounded-lg p-component-padding shadow-sm border border-outline-variant hover:shadow-lg transition-all group card-lift">
+<div class="h-48 rounded overflow-hidden mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A modern exterior air conditioning compressor unit being serviced in a bright, sunlit backyard setting. The image is captured with vibrant, clear lighting that suggests a hot summer day. The focus is on the technical cleanliness and organization of the HVAC components. The color palette uses bright whites and service blues, reflecting a professional and relief-oriented atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCj0ypI-GY0Z31P7I2d8OXsTKVCvxUW4sSqCTZz1QFZ8Ic3RcVfj4CtIXJ2Yi_hmBjLXHYKdpTDYnnEKtuhEzGXyBSsp00vBEW5Xbo6h0KeqbJm_wTnFJLnK6_QFtZmYMa-WzJjNz-t5hZwAQxh8fCkppTEYLYv6ln9Mc4LEnjQ1iewZhUwR43Y3CTDQU7Xp3mRTh3Fd98WaOTIZkxbpW_ODlvCzBB-BP2aNVHBtdq2QEtm5HLOhYkyZLK2kvD-QLwSO0f97SYHYw"/>
+</div>
+<span class="material-symbols-outlined text-service-blue mb-4 transition-transform group-hover:spin" style="font-size: 40px;">ac_unit</span>
+<h3 class="font-headline-md text-headline-md mb-2">Air Conditioning</h3>
+<p class="text-on-surface-variant mb-6">High-efficiency cooling systems, repair, and annual tune-ups.</p>
+<a class="text-primary font-bold flex items-center gap-2 hover:gap-4 transition-all" href="#">
+                Learn More <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<!-- Card 4 -->
+<div class="bg-white rounded-lg p-component-padding shadow-sm border border-outline-variant hover:shadow-lg transition-all group card-lift">
+<div class="h-48 rounded overflow-hidden mb-6">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A clean, industrial-style furnace and heating system setup in a residential basement. The lighting is warm and comforting, contrasting with the dark navy mechanical pipes. The composition is structured and symmetric, showing a high level of installation expertise. The overall look is modern and corporate, emphasizing systematic reliability and home safety during cold seasons." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCknVeObz8bwaZdG9m5Vuk1GA5MHgU3434wnzxSbLH4-TGhZtAAS9_J5WKOfe9nzQhooXjfjpBjXvKXsF4qZ-8i_SUHTTJSk46ihAf-gZJOjQBl9GXfHdaUZI9kTvBQ5xngAQGoy49GatpakxPZ8gxwNpmshBlOtTDRP4tt2CDUM6rPNn0-JpunM0atKSjzqvOWLSIbCmL-F0QXGlOQD5WwSkJ-ugc1gFqT_Ytf1_GdkDXH7rs3RKAb_n4gkkEegVDLT69o4fW74Fg"/>
+</div>
+<span class="material-symbols-outlined text-service-blue mb-4 transition-transform group-hover:translate-y-[-4px]" style="font-size: 40px;">heat_pump</span>
+<h3 class="font-headline-md text-headline-md mb-2">Heating Systems</h3>
+<p class="text-on-surface-variant mb-6">Furnace installation, heat pump service, and safety inspections.</p>
+<a class="text-primary font-bold flex items-center gap-2 hover:gap-4 transition-all" href="#">
+                Learn More <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="bg-surface-container-low py-section-gap reveal">
+<div class="max-w-container-max mx-auto px-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="text-center p-8 bg-white rounded-xl shadow-sm card-lift">
+<div class="w-16 h-16 bg-navy-deep text-white rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-size: 32px;">engineering</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-4">Highly Trained Technicians</h4>
+<p class="text-on-surface-variant">Our team undergoes continuous education to stay at the forefront of HVAC and plumbing technology.</p>
+</div>
+<div class="text-center p-8 bg-white rounded-xl shadow-sm card-lift">
+<div class="w-16 h-16 bg-navy-deep text-white rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-size: 32px;">schedule</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-4">On-Time &amp; Clean</h4>
+<p class="text-on-surface-variant">We respect your home. We arrive on schedule and use protective covers to keep your space pristine.</p>
+</div>
+<div class="text-center p-8 bg-white rounded-xl shadow-sm card-lift">
+<div class="w-16 h-16 bg-navy-deep text-white rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-size: 32px;">verified_user</span>
+</div>
+<h4 class="font-headline-md text-headline-md mb-4">100% Satisfaction</h4>
+<p class="text-on-surface-variant">We aren't done until you're happy. Our 50-year reputation is built on standing behind our work.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Instant Quote Form -->
+<section class="py-section-gap max-w-container-max mx-auto px-section-gap reveal">
+<div class="bg-navy-deep rounded-2xl overflow-hidden shadow-2xl flex flex-col lg:flex-row">
+<div class="flex-1 p-12 text-white">
+<h2 class="font-headline-lg text-headline-lg mb-6">Get Your Free Service Quote</h2>
+<p class="text-white/70 mb-8">Tell us about your project and we'll get back to you with a detailed estimate. Fast, professional, and no-obligation.</p>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 hover:translate-x-2 transition-transform">
+<span class="material-symbols-outlined text-amber-accent">check_circle</span>
+                    No Hidden Fees
+                </li>
+<li class="flex items-center gap-3 hover:translate-x-2 transition-transform">
+<span class="material-symbols-outlined text-amber-accent">check_circle</span>
+                    Flexible Financing Options
+                </li>
+<li class="flex items-center gap-3 hover:translate-x-2 transition-transform">
+<span class="material-symbols-outlined text-amber-accent">check_circle</span>
+                    Expert Advice Included
+                </li>
+</ul>
+</div>
+<div class="flex-[1.5] bg-white p-12">
+<form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="col-span-full md:col-span-1">
+<label class="block font-label-md text-navy-deep mb-2">Service Type</label>
+<select class="w-full rounded-lg border-outline-variant focus:ring-2 focus:ring-amber-accent focus:border-amber-accent transition-all duration-300">
+<option>Plumbing Repair</option>
+<option>AC Installation</option>
+<option>Heating Service</option>
+<option>Maintenance Plan</option>
+</select>
+</div>
+<div class="col-span-full md:col-span-1">
+<label class="block font-label-md text-navy-deep mb-2">Zip Code</label>
+<input class="w-full rounded-lg border-outline-variant focus:ring-2 focus:ring-amber-accent focus:border-amber-accent transition-all duration-300" placeholder="e.g. 91763" type="text"/>
+</div>
+<div class="col-span-full md:col-span-1">
+<label class="block font-label-md text-navy-deep mb-2">Full Name</label>
+<input class="w-full rounded-lg border-outline-variant focus:ring-2 focus:ring-amber-accent focus:border-amber-accent transition-all duration-300" placeholder="Your Name" type="text"/>
+</div>
+<div class="col-span-full md:col-span-1">
+<label class="block font-label-md text-navy-deep mb-2">Phone Number</label>
+<input class="w-full rounded-lg border-outline-variant focus:ring-2 focus:ring-amber-accent focus:border-amber-accent transition-all duration-300" placeholder="(000) 000-0000" type="tel"/>
+</div>
+<button class="col-span-full btn-shimmer text-navy-deep font-bold py-4 rounded-lg uppercase tracking-widest hover:scale-[1.02] transition-all shadow-lg active:scale-95" type="submit">
+                    Get My Free Quote
+                </button>
+</form>
+</div>
+</div>
+</section>
+<!-- Reviews Section -->
+<section class="bg-surface-container-high py-section-gap reveal">
+<div class="max-w-container-max mx-auto px-section-gap">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2">Homeowner Approved</h2>
+<div class="flex items-center gap-4">
+<div class="flex text-amber-accent">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-bold text-headline-md">4.9 / 5 Average Rating</span>
+</div>
+</div>
+<button class="bg-white text-primary border-2 border-primary px-6 py-3 rounded-lg font-bold hover:bg-primary hover:text-white transition-all hover:scale-105 shadow-sm">
+                Read All Reviews
+            </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Review 1 -->
+<div class="bg-white p-8 rounded-xl shadow-sm border border-outline-variant relative card-lift">
+<div class="absolute top-8 right-8 text-amber-accent/20">
+<span class="material-symbols-outlined" style="font-size: 64px;">format_quote</span>
+</div>
+<div class="flex text-amber-accent mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md text-on-surface mb-6 leading-relaxed">"Klaus &amp; Sons came out for a plumbing emergency on a Saturday night. They were professional, clean, and solved the issue quickly. Highly recommend!"</p>
+<div class="font-bold">- Sarah M., Upland CA</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-white p-8 rounded-xl shadow-sm border border-outline-variant relative card-lift">
+<div class="absolute top-8 right-8 text-amber-accent/20">
+<span class="material-symbols-outlined" style="font-size: 64px;">format_quote</span>
+</div>
+<div class="flex text-amber-accent mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md text-on-surface mb-6 leading-relaxed">"Replaced my whole AC unit last month. The price was fair and the financing options through Hero made it easy to afford. Great team."</p>
+<div class="font-bold">- James T., Ontario CA</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-white p-8 rounded-xl shadow-sm border border-outline-variant relative card-lift">
+<div class="absolute top-8 right-8 text-amber-accent/20">
+<span class="material-symbols-outlined" style="font-size: 64px;">format_quote</span>
+</div>
+<div class="flex text-amber-accent mb-4">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-body-md text-on-surface mb-6 leading-relaxed">"Been using them for 20 years. Always honest, always reliable. Best heating and plumbing shop in the Inland Empire."</p>
+<div class="font-bold">- Deborah R., Montclair CA</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Service Area Map -->
+<section class="py-section-gap max-w-container-max mx-auto px-section-gap reveal">
+<div class="flex flex-col lg:flex-row items-center gap-16">
+<div class="flex-1 order-2 lg:order-1">
+<div class="bg-surface-container rounded-2xl p-8 border border-outline-variant overflow-hidden relative min-h-[400px] flex items-center justify-center group">
+<div class="w-full h-full absolute inset-0 opacity-80 grayscale transition-all duration-500 group-hover:grayscale-0 group-hover:scale-105" data-location="Montclair, CA" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAQ3WKNqucGO9NhU4THjOuB9eUfXepWfPBrWV0iuHOpc7tIthPaf2VfY2YPcv8XlB_dFfaFQiq3-i2C3G27v3v5YNlTbrhlAYX7fZveE8WwQsBIZQIDv6gtDiqG5t473EHrxJMOsrqFSbGLgRpY00EbONcquE6OWy_pnL06E-Qq80TXLxobX0wNICra0LPT2ombn3LhDU-Y71litJJps4iVziGw-VgJFOmQi39_wtVgWSaWzRFoeFmvmXUGsS9vKt_oUaf-0eVOTDw'); background-size: cover; background-position: center;"></div>
+<div class="relative z-10 bg-white/90 backdrop-blur-sm p-6 rounded-lg shadow-xl border border-white max-w-xs text-center transform transition-transform group-hover:scale-110">
+<span class="material-symbols-outlined text-service-blue text-4xl mb-4 pulse-icon">location_on</span>
+<h3 class="font-bold text-xl mb-2">Serving the Inland Empire</h3>
+<p class="text-sm text-on-surface-variant">Fast response times across Montclair, Ontario, Upland, Rancho Cucamonga, and Chino.</p>
+</div>
+</div>
+</div>
+<div class="flex-1 order-1 lg:order-2">
+<h2 class="font-headline-lg text-headline-lg mb-6">Our Service Area</h2>
+<p class="text-body-lg text-on-surface-variant mb-8">We proudly serve residential and commercial clients throughout the Inland Empire. Check if we're in your neighborhood:</p>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+<div class="bg-white px-4 py-3 rounded border border-outline-variant font-bold text-center hover:bg-service-blue hover:text-white transition-all cursor-default">Montclair</div>
+<div class="bg-white px-4 py-3 rounded border border-outline-variant font-bold text-center hover:bg-service-blue hover:text-white transition-all cursor-default">Ontario</div>
+<div class="bg-white px-4 py-3 rounded border border-outline-variant font-bold text-center hover:bg-service-blue hover:text-white transition-all cursor-default">Upland</div>
+<div class="bg-white px-4 py-3 rounded border border-outline-variant font-bold text-center hover:bg-service-blue hover:text-white transition-all cursor-default">Rancho Cucamonga</div>
+<div class="bg-white px-4 py-3 rounded border border-outline-variant font-bold text-center hover:bg-service-blue hover:text-white transition-all cursor-default">Chino</div>
+<div class="bg-white px-4 py-3 rounded border border-outline-variant font-bold text-center hover:bg-service-blue hover:text-white transition-all cursor-default">Claremont</div>
+</div>
+<div class="mt-8 p-4 bg-service-blue/10 rounded-lg flex items-center gap-3 animate-pulse">
+<span class="material-symbols-outlined text-service-blue">info</span>
+<span class="text-sm">Don't see your city? Call us – we might still cover your area!</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Financing Banner -->
+<section class="bg-amber-accent py-12 reveal">
+<div class="max-w-container-max mx-auto px-section-gap flex flex-col md:flex-row items-center justify-between gap-8 text-navy-deep">
+<div class="flex items-center gap-6">
+<div class="hidden sm:flex w-16 h-16 bg-navy-deep text-white rounded-full items-center justify-center shrink-0 shadow-lg">
+<span class="material-symbols-outlined" style="font-size: 32px;">payments</span>
+</div>
+<div>
+<h2 class="font-headline-lg text-headline-lg mb-1">Need Flexible Payment Options?</h2>
+<p class="font-body-lg">Ask About Our Hero Financing Program - 0% Down for Qualified Homeowners.</p>
+</div>
+</div>
+<button class="bg-navy-deep text-white px-10 py-4 rounded-lg font-bold text-lg hover:shadow-2xl transition-all whitespace-nowrap hover:scale-105 active:scale-95">
+            Check Eligibility
+        </button>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-primary-container text-on-primary">
+<div class="max-w-container-max mx-auto px-section-gap py-16 grid grid-cols-1 md:grid-cols-4 gap-gutter">
+<div class="space-y-6">
+<div class="text-headline-lg font-headline-lg font-bold text-on-primary">Klaus &amp; Sons</div>
+<p class="text-on-primary-container opacity-80">Serving our neighbors since 1973 with integrity, precision, and reliable service. Your home comfort is our mission.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-amber-accent transition-all hover:scale-110" href="#">
+<span class="material-symbols-outlined text-sm">public</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-primary mb-6">Our Services</h4>
+<ul class="space-y-4 font-label-md">
+<li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors inline-block hover:translate-x-1" href="#">Plumbing Services</a></li>
+<li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors inline-block hover:translate-x-1" href="#">HVAC Repair</a></li>
+<li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors inline-block hover:translate-x-1" href="#">Emergency Service</a></li>
+<li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors inline-block hover:translate-x-1" href="#">Financing Options</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-primary mb-6">Quick Links</h4>
+<ul class="space-y-4 font-label-md">
+<li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors inline-block hover:translate-x-1" href="#">Privacy Policy</a></li>
+<li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors inline-block hover:translate-x-1" href="#">Terms of Service</a></li>
+<li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors inline-block hover:translate-x-1" href="#">About Us</a></li>
+<li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors inline-block hover:translate-x-1" href="#">Our History</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-primary mb-6">Contact Us</h4>
+<div class="space-y-4 font-body-md text-on-primary-container">
+<p class="flex items-start gap-3 hover:translate-x-1 transition-transform cursor-default">
+<span class="material-symbols-outlined text-amber-accent">location_on</span>
+                    9400 Benson Ave, Montclair, CA 91763
+                </p>
+<p class="flex items-center gap-3 hover:translate-x-1 transition-transform cursor-default">
+<span class="material-symbols-outlined text-amber-accent">call</span>
+                    909-982-5698
+                </p>
+<p class="flex items-center gap-3 hover:translate-x-1 transition-transform cursor-default">
+<span class="material-symbols-outlined text-amber-accent">schedule</span>
+                    Open 24/7 for Emergencies
+                </p>
+</div>
+</div>
+</div>
+<div class="border-t border-white/10 py-8 px-section-gap max-w-container-max mx-auto text-center text-sm opacity-60">
+        © 2024 Klaus &amp; Sons Plumbing, Heating &amp; Air Conditioning. All rights reserved. Licensed &amp; Bonded.
+    </div>
+</footer>
+<script>
+    // Intersection Observer for scroll animations
+    const revealCallback = (entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+                // Optional: stop observing once it has revealed
+                // observer.unobserve(entry.target);
+            }
+        });
+    };
+
+    const revealObserver = new IntersectionObserver(revealCallback, {
+        threshold: 0.1
+    });
+
+    document.querySelectorAll('.reveal').forEach(el => {
+        revealObserver.observe(el);
+    });
+
+    // Sticky Header Scroll Effect
+    const header = document.getElementById('main-header');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 100) {
+            header.classList.add('header-scrolled');
+        } else {
+            header.classList.remove('header-scrolled');
+        }
+    });
+
+    // Button interactions
+    document.querySelectorAll('button').forEach(button => {
+        button.addEventListener('mousedown', () => {
+            button.classList.add('scale-95');
+        });
+        button.addEventListener('mouseup', () => {
+            button.classList.remove('scale-95');
+        });
+        // Ensure scale-105 is handled by tailwind transition classes for smoothness
+        button.classList.add('transition-all', 'duration-200');
+    });
+
+    // Immediate check for elements already in view
+    document.addEventListener('DOMContentLoaded', () => {
+        window.dispatchEvent(new Event('scroll'));
+    });
+</script>
+</body></html>

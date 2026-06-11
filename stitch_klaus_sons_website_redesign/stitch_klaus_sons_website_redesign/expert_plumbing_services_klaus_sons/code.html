@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Expert Plumbing Services | Klaus &amp; Sons</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Inter:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface": "#121c28",
+                      "on-error-container": "#93000a",
+                      "on-tertiary-fixed-variant": "#653e00",
+                      "surface-container-lowest": "#ffffff",
+                      "on-secondary": "#ffffff",
+                      "primary-fixed-dim": "#bbc7df",
+                      "on-secondary-container": "#616363",
+                      "on-primary": "#ffffff",
+                      "secondary": "#5d5f5f",
+                      "service-blue": "#3170B8",
+                      "surface-muted": "#F3F4F6",
+                      "outline-variant": "#c5c6cd",
+                      "tertiary": "#000000",
+                      "tertiary-container": "#2a1700",
+                      "on-tertiary": "#ffffff",
+                      "surface-container-highest": "#d9e3f4",
+                      "on-tertiary-container": "#b87500",
+                      "error": "#ba1a1a",
+                      "inverse-surface": "#27313e",
+                      "outline": "#75777d",
+                      "on-error": "#ffffff",
+                      "inverse-on-surface": "#eaf1ff",
+                      "on-background": "#121c28",
+                      "on-secondary-fixed": "#1a1c1c",
+                      "primary-fixed": "#d7e3fc",
+                      "on-surface-variant": "#45474c",
+                      "primary-container": "#101c2e",
+                      "error-container": "#ffdad6",
+                      "on-secondary-fixed-variant": "#454747",
+                      "primary": "#000000",
+                      "surface-dim": "#d1dbec",
+                      "surface-tint": "#535f74",
+                      "emergency-red": "#DC2626",
+                      "surface-bright": "#f8f9ff",
+                      "on-primary-container": "#79849b",
+                      "surface-container-high": "#dfe9fa",
+                      "surface-container": "#e5eeff",
+                      "on-primary-fixed": "#101c2e",
+                      "on-tertiary-fixed": "#2a1700",
+                      "secondary-fixed": "#e2e2e2",
+                      "tertiary-fixed-dim": "#ffb95f",
+                      "surface": "#f8f9ff",
+                      "tertiary-fixed": "#ffddb8",
+                      "surface-variant": "#d9e3f4",
+                      "background": "#f8f9ff",
+                      "secondary-container": "#dfe0e0",
+                      "surface-container-low": "#eef4ff",
+                      "secondary-fixed-dim": "#c6c6c7",
+                      "on-primary-fixed-variant": "#3c475b",
+                      "inverse-primary": "#bbc7df",
+                      "brand-amber": "#F59E0B"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "section-gap": "80px",
+                      "container-max": "1280px",
+                      "component-padding": "12px",
+                      "margin-mobile": "16px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "headline-lg": ["Montserrat"],
+                      "headline-xl-mobile": ["Montserrat"],
+                      "body-lg": ["Inter"],
+                      "headline-md": ["Montserrat"],
+                      "label-md": ["Inter"],
+                      "headline-xl": ["Montserrat"],
+                      "body-md": ["Inter"]
+              },
+              "fontSize": {
+                      "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "headline-xl-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "label-md": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .service-card-hover:hover {
+            transform: translateY(-4px);
+            box-shadow: 0px 12px 40px rgba(10, 22, 40, 0.08);
+        }
+        .emergency-glow {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(245, 158, 11, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface">
+<!-- Top Navigation -->
+<header class="bg-surface dark:bg-on-surface border-b border-outline-variant dark:border-outline shadow-sm dark:shadow-none sticky top-0 z-50">
+<div class="flex justify-between items-center px-margin-mobile md:px-gutter max-w-container-max mx-auto w-full h-20">
+<div class="text-headline-md font-headline-xl text-on-surface dark:text-surface-bright font-bold tracking-tight">
+                Klaus &amp; Sons
+            </div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-label-md text-label-md text-primary dark:text-primary-fixed-dim font-bold border-b-2 border-primary hover:text-primary transition-colors duration-200" href="#">Residential</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-secondary-container hover:text-primary transition-colors duration-200" href="#">Commercial</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-secondary-container hover:text-primary transition-colors duration-200" href="#">About</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-secondary-container hover:text-primary transition-colors duration-200" href="#">Reviews</a>
+<a class="font-label-md text-label-md text-on-surface-variant dark:text-on-secondary-container hover:text-primary transition-colors duration-200" href="#">Contact</a>
+</nav>
+<div class="flex gap-4 items-center">
+<span class="hidden lg:block font-label-md text-label-md text-on-surface-variant">(555) 012-3456</span>
+<button class="bg-brand-amber text-on-surface px-6 py-3 font-label-md text-label-md font-bold uppercase tracking-widest active:opacity-80 active:scale-95 transition-all emergency-glow">
+                    Emergency Service
+                </button>
+</div>
+</div>
+</header>
+<main>
+<!-- Section 1: Page Hero -->
+<section class="relative bg-primary-container py-24 md:py-32 overflow-hidden">
+<div class="absolute inset-0 opacity-10">
+<div class="absolute inset-0 bg-[radial-gradient(#F59E0B_1px,transparent_1px)] [background-size:20px_20px]"></div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter relative z-10">
+<div class="max-w-3xl">
+<div class="flex items-center gap-2 mb-6">
+<span class="h-px w-12 bg-brand-amber"></span>
+<span class="text-brand-amber font-label-md text-label-md tracking-widest uppercase">Trusted Heritage Since 1973</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-white mb-6">Expert Plumbing Services in the Inland Empire</h1>
+<p class="font-body-lg text-body-lg text-on-primary-container mb-10 max-w-2xl">
+                        Available 24/7 · Licensed &amp; Insured · Serving Since 1973. From leak detection to full copper repiping, we provide precise plumbing solutions for generations of Inland Empire families.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-brand-amber text-on-surface px-8 py-4 font-label-md text-label-md font-bold text-center active:scale-95 transition-transform" href="tel:9099825698">
+                            Call 909-982-5698
+                        </a>
+<a class="border border-outline-variant text-white px-8 py-4 font-label-md text-label-md font-bold text-center hover:bg-white/10 transition-colors" href="#services">
+                            View All Services
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Services Grid -->
+<section class="py-section-gap bg-surface" id="services">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">Complete Plumbing Solutions</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto">Master plumbing expertise for every corner of your home, executed with legacy-grade precision.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="bg-white p-8 border border-outline-variant rounded-lg service-card-hover transition-all duration-300 flex flex-col h-full">
+<span class="material-symbols-outlined text-4xl text-service-blue mb-6">emergency_home</span>
+<h3 class="font-headline-md text-headline-md mb-3">24-Hour Emergency Plumbing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Rapid response for burst pipes, major leaks, and sewer backups whenever you need us.</p>
+<a class="flex items-center gap-2 text-brand-amber font-label-md text-label-md hover:underline group" href="#">
+                            LEARN MORE <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<!-- Card 2 -->
+<div class="bg-white p-8 border border-outline-variant rounded-lg service-card-hover transition-all duration-300 flex flex-col h-full">
+<span class="material-symbols-outlined text-4xl text-service-blue mb-6">faucet</span>
+<h3 class="font-headline-md text-headline-md mb-3">Faucets and Sinks</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Professional installation and repair of all fixture brands for kitchens and bathrooms.</p>
+<a class="flex items-center gap-2 text-brand-amber font-label-md text-label-md hover:underline group" href="#">
+                            LEARN MORE <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<!-- Card 3 -->
+<div class="bg-white p-8 border border-outline-variant rounded-lg service-card-hover transition-all duration-300 flex flex-col h-full">
+<span class="material-symbols-outlined text-4xl text-service-blue mb-6">water_heater</span>
+<h3 class="font-headline-md text-headline-md mb-3">Hot Water Heater Repair</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Expert diagnostic and repair services to restore your hot water quickly and efficiently.</p>
+<a class="flex items-center gap-2 text-brand-amber font-label-md text-label-md hover:underline group" href="#">
+                            LEARN MORE <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<!-- Card 4 -->
+<div class="bg-white p-8 border border-outline-variant rounded-lg service-card-hover transition-all duration-300 flex flex-col h-full">
+<span class="material-symbols-outlined text-4xl text-service-blue mb-6">tablet</span>
+<h3 class="font-headline-md text-headline-md mb-3">Toilet Repair</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Fixing clogs, leaks, and running toilets with durable components that last.</p>
+<a class="flex items-center gap-2 text-brand-amber font-label-md text-label-md hover:underline group" href="#">
+                            LEARN MORE <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<!-- Card 5 -->
+<div class="bg-white p-8 border border-outline-variant rounded-lg service-card-hover transition-all duration-300 flex flex-col h-full">
+<span class="material-symbols-outlined text-4xl text-service-blue mb-6">plumbing</span>
+<h3 class="font-headline-md text-headline-md mb-3">Gas Line Repair</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Certified safety-first gas line inspections, repairs, and new line installations.</p>
+<a class="flex items-center gap-2 text-brand-amber font-label-md text-label-md hover:underline group" href="#">
+                            LEARN MORE <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<!-- Card 6 -->
+<div class="bg-white p-8 border border-outline-variant rounded-lg service-card-hover transition-all duration-300 flex flex-col h-full">
+<span class="material-symbols-outlined text-4xl text-service-blue mb-6">waves</span>
+<h3 class="font-headline-md text-headline-md mb-3">Water Pressure Issues</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">System diagnostics for low pressure or damaging high pressure surges.</p>
+<a class="flex items-center gap-2 text-brand-amber font-label-md text-label-md hover:underline group" href="#">
+                            LEARN MORE <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<!-- Card 7 -->
+<div class="bg-white p-8 border border-outline-variant rounded-lg service-card-hover transition-all duration-300 flex flex-col h-full">
+<span class="material-symbols-outlined text-4xl text-service-blue mb-6">construction</span>
+<h3 class="font-headline-md text-headline-md mb-3">Earthquake Valves</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Protect your home with automatic gas shut-off valves triggered by seismic activity.</p>
+<a class="flex items-center gap-2 text-brand-amber font-label-md text-label-md hover:underline group" href="#">
+                            LEARN MORE <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<!-- Card 8 -->
+<div class="bg-white p-8 border border-outline-variant rounded-lg service-card-hover transition-all duration-300 flex flex-col h-full">
+<span class="material-symbols-outlined text-4xl text-service-blue mb-6">countertops</span>
+<h3 class="font-headline-md text-headline-md mb-3">Garbage Disposals</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Repairing jammed units or installing powerful new heavy-duty models.</p>
+<a class="flex items-center gap-2 text-brand-amber font-label-md text-label-md hover:underline group" href="#">
+                            LEARN MORE <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+<!-- Card 9 -->
+<div class="bg-white p-8 border border-outline-variant rounded-lg service-card-hover transition-all duration-300 flex flex-col h-full">
+<span class="material-symbols-outlined text-4xl text-service-blue mb-6">instant_mix</span>
+<h3 class="font-headline-md text-headline-md mb-3">Tankless Water Heaters</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">Upgrade to energy-efficient endless hot water with our specialist installation.</p>
+<a class="flex items-center gap-2 text-brand-amber font-label-md text-label-md hover:underline group" href="#">
+                            LEARN MORE <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Featured Image Block -->
+<section class="py-section-gap bg-surface-muted overflow-hidden">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col lg:flex-row items-stretch">
+<div class="w-full lg:w-1/2 min-h-[400px] md:min-h-[600px] relative">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A professional master plumber wearing a clean dark navy uniform carefully inspecting copper pipes under a kitchen sink. The setting is a modern, high-end kitchen with white marble countertops and soft, warm task lighting. The technician's focused expression and organized tools convey a sense of expertise and reliability. The overall aesthetic is clean, corporate, and highly professional with a focus on precision and detail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlzNiWCkDBvh7oA3Xj_1w_dZdIyhYESCDVsHpXWfmA6fKzfhvo2Lrmbm1dI3OVmDSSqqCMk2TRw-Xp_47az10yXSWSVuq5b8KWvteHHTp-juiWh7O4WiSP38hWZLw3PkZp8njg1cJZnK6_ePEggltymZmJMMIhRyDI1lYi8H1XhlXj3mBS_mdyN-800qlPObBn8F8q99kTJoZ3paNEehy4H0AfwVE17qrkqxN1oTgS0Ese_mOKpZHVTkcuzF0lC9nTfdKxUgr1rZQ"/>
+</div>
+<div class="w-full lg:w-1/2 bg-white p-margin-mobile md:p-16 lg:p-24 flex flex-col justify-center">
+<h2 class="font-headline-xl text-headline-xl mb-8">Done Right The First Time</h2>
+<div class="space-y-6 mb-12">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-service-blue pt-1">verified_user</span>
+<div>
+<h4 class="font-headline-md text-headline-md mb-1">Licensed &amp; Master Technicians</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Every member of our team is fully vetted, licensed, and undergoes continuous training on the latest plumbing technology.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-service-blue pt-1">cleaning_services</span>
+<div>
+<h4 class="font-headline-md text-headline-md mb-1">Clean &amp; Respectful Service</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">We treat your home like our own. Our technicians use floor protectors and leave every workspace spotless.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-service-blue pt-1">payments</span>
+<div>
+<h4 class="font-headline-md text-headline-md mb-1">Upfront Transparent Pricing</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">No hidden fees or surprise costs. We provide a detailed estimate before any work begins for your total peace of mind.</p>
+</div>
+</div>
+</div>
+<button class="bg-on-surface text-white px-10 py-5 font-label-md text-label-md font-bold self-start active:opacity-90 active:scale-95 transition-all">
+                            SCHEDULE SERVICE
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Commercial Plumbing Banner -->
+<section class="py-20 bg-primary-container relative overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter relative z-10 flex flex-col md:flex-row items-center justify-between gap-10">
+<div class="max-w-2xl">
+<h2 class="font-headline-lg text-headline-lg text-white mb-4">Need Commercial Plumbing?</h2>
+<p class="font-body-md text-body-md text-on-primary-container">We handle large-scale facilities and industrial plumbing needs across the Inland Empire. From commercial water heaters to main line maintenance, we keep your business running smoothly.</p>
+</div>
+<button class="bg-white text-on-surface px-8 py-4 font-label-md text-label-md font-bold border-b-4 border-brand-amber active:translate-y-1 active:border-b-0 transition-all whitespace-nowrap">
+                    GET A QUOTE
+                </button>
+</div>
+</section>
+<!-- Section 5: Bottom CTA (Financing Strip) -->
+<section class="bg-surface-container-highest border-t border-b border-outline-variant py-8">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-gutter flex flex-col lg:flex-row items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<div class="bg-brand-amber p-3 rounded-full">
+<span class="material-symbols-outlined text-on-surface">finance_chip</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md text-on-surface">Need Flexible Payment Options?</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Ask About Our Hero Financing Program - 0% Down for Qualified Homeowners.</p>
+</div>
+</div>
+<button class="bg-on-surface text-white px-8 py-4 font-label-md text-label-md font-bold rounded-lg hover:bg-on-surface-variant transition-colors">
+                    CHECK ELIGIBILITY
+                </button>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary-container dark:bg-tertiary-container w-full py-section-gap px-margin-mobile md:px-gutter grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-2">
+<div class="text-headline-md font-headline-lg text-surface-container-lowest mb-6">Klaus &amp; Sons</div>
+<p class="text-on-primary-container opacity-80 max-w-sm mb-8 font-body-md text-body-md">
+                Dedicated to providing premium plumbing and HVAC services since 1973. Family owned, community focused, and technically superior.
+            </p>
+<div class="flex gap-4">
+<a class="text-on-primary-container hover:text-surface-bright transition-opacity" href="#"><span class="material-symbols-outlined">face_nod</span></a>
+<a class="text-on-primary-container hover:text-surface-bright transition-opacity" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+<a class="text-on-primary-container hover:text-surface-bright transition-opacity" href="#"><span class="material-symbols-outlined">place</span></a>
+</div>
+</div>
+<div>
+<h5 class="text-white font-headline-md text-headline-md mb-6">Services</h5>
+<ul class="space-y-4">
+<li><a class="font-label-md text-label-md text-on-primary-container opacity-80 hover:text-surface-bright transition-opacity" href="#">Residential Plumbing</a></li>
+<li><a class="font-label-md text-label-md text-on-primary-container opacity-80 hover:text-surface-bright transition-opacity" href="#">Commercial Services</a></li>
+<li><a class="font-label-md text-label-md text-on-primary-container opacity-80 hover:text-surface-bright transition-opacity" href="#">Heating &amp; Cooling</a></li>
+<li><a class="font-label-md text-label-md text-on-primary-container opacity-80 hover:text-surface-bright transition-opacity" href="#">Emergency Guide</a></li>
+</ul>
+</div>
+<div>
+<h5 class="text-white font-headline-md text-headline-md mb-6">Quick Links</h5>
+<ul class="space-y-4">
+<li><a class="font-label-md text-label-md text-on-primary-container opacity-80 hover:text-surface-bright transition-opacity" href="#">Privacy Policy</a></li>
+<li><a class="font-label-md text-label-md text-on-primary-container opacity-80 hover:text-surface-bright transition-opacity" href="#">Terms of Service</a></li>
+<li><a class="font-label-md text-label-md text-on-primary-container opacity-80 hover:text-surface-bright transition-opacity" href="#">Service Areas</a></li>
+<li><a class="font-label-md text-label-md text-on-primary-container opacity-80 hover:text-surface-bright transition-opacity" href="#">Careers</a></li>
+</ul>
+</div>
+<div class="col-span-1 md:col-span-4 border-t border-on-primary-container/20 pt-8 mt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-body-md text-body-md text-on-primary-container opacity-80 text-center md:text-left">
+                © 2024 Heritage Plumbing &amp; HVAC. All rights reserved. Licensed &amp; Bonded.
+            </p>
+<div class="flex gap-2 items-center">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<span class="text-on-primary-container text-xs font-bold uppercase tracking-widest">Available Now</span>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions for service cards
+        document.querySelectorAll('.service-card-hover').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                const icon = card.querySelector('.material-symbols-outlined');
+                icon.style.transform = 'scale(1.1) rotate(-5deg)';
+                icon.style.transition = 'transform 0.3s ease';
+            });
+            card.addEventListener('mouseleave', () => {
+                const icon = card.querySelector('.material-symbols-outlined');
+                icon.style.transform = 'scale(1) rotate(0deg)';
+            });
+        });
+    </script>
+</body></html>
